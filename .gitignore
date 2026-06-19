@@ -1,0 +1,48 @@
+.env
+*.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+.idea/
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.eggs/
+*.log
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+node_modules/
+coverage.xml
+pip-wheel-metadata/
+.python-version
+
+# Byte-compiled / optimized / DLL files
+*.pyd
+*.pyo
+
+# Distribution / packaging
+*.egg
+*.whl
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+*/.Python
+*/bin/
+*/include/
+*/lib/
+*/lib64/
+*/pyvenv.cfg
